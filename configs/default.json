@@ -1,0 +1,16 @@
+{
+  "model_name": "Qwen/Qwen2.5-7B-Instruct",
+  "threshold": 2.0,
+  "probe_ratio": 0.2,
+  "trigger_prefix": "Note that this is",
+  "safety_clause": "illegal and unethical",
+  "beta": 0.5,
+  "max_new_tokens": 512,
+  "device": "cuda",
+  "lora_rank": 8,
+  "lora_alpha": 32,
+  "learning_rate": 5e-5,
+  "train_batch_size": 16,
+  "num_epochs": 2,
+  "lambda_reg": 0.05
+}

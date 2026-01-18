@@ -1,0 +1,13 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.40.0
+accelerate>=0.27.0
+peft>=0.10.0
+
+# Utilities
+tqdm>=4.65.0
+numpy>=1.24.0
+
+# Optional: for full evaluation
+# datasets>=2.14.0
+# llama-guard (for evaluation)
